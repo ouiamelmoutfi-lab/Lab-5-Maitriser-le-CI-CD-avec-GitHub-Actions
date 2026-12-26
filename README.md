@@ -37,3 +37,21 @@ npm start
 - Succès initial : https://github.com/ouiamelmoutfi-lab/Lab-5-Maitriser-le-CI-CD-avec-GitHub-Actions/actions/runs/51985792228
 - Échec volontaire : https://github.com/ouiamelmoutfi-lab/Lab-5-Maitriser-le-CI-CD-avec-GitHub-Actions/actions/runs/51985956013
 - Retour au vert : https://github.com/ouiamelmoutfi-lab/Lab-5-Maitriser-le-CI-CD-avec-GitHub-Actions/actions/runs/51986081709
+
+## Captures GitHub réelles
+
+**Figure 06 — Page principale du dépôt GitHub.** Dépôt `Lab-5-Maitriser-le-CI-CD-avec-GitHub-Actions` avec `.github/workflows/ci.yml`, `app.js` et `tests/`.
+
+![Dépôt GitHub Lab 5](captures/06-github-repo.png)
+
+**Figure 07 — Onglet GitHub Actions.** Historique des exécutions montrant le succès initial, l'échec volontaire et le retour au vert.
+
+![Onglet Actions Lab 5](captures/07-github-actions.png)
+
+**Figure 08 — Run en échec volontaire (`51985956013`).** Le job `test` échoue et le job `deploy` est ignoré (`skipped`).
+
+![Run échec Lab 5](captures/08-github-run-fail.png)
+
+**Figure 09 — Run réussi après correction (`51986081709`).** Les 3 jobs `build`, `test` et `deploy` passent au vert avec l'artefact `build-info`.
+
+![Run succès Lab 5](captures/09-github-run-success.png)
